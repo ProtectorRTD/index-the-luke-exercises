@@ -1,16 +1,16 @@
 # Задание 2.7. Впишите ответы после двоеточия, числа цифрами.
-table_pages:
-index_pages:
+table_pages: 102464
+index_pages: 15864
 
 # Запрос A
-a_rows:
-a_buffers:
+a_rows: 11
+a_buffers: 14
 
 # Запрос B
-b_rows:
-b_buffers:
+b_rows: 530
+b_buffers: 534
 
 # Запрос C
-c_rows:
-c_node:
-c_buffers:
+c_rows: 50221
+c_node: Bitmap Heap Scan
+c_buffers: 55703
