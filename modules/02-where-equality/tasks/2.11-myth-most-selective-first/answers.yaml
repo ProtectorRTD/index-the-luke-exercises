@@ -1,10 +1,10 @@
 # Задание 2.11. Впишите ответы после двоеточия, числа цифрами.
-cs_pages:
-sc_pages:
-both_via_cs:
-both_via_sc:
-queue_via_cs:
-queue_via_sc:
+cs_pages: 15864
+sc_pages: 15739 
+both_via_cs: 6
+both_via_sc: 6
+queue_via_cs: 48756
+queue_via_sc: 33127
 
 # customer_id или status
-leading_column:
+leading_column: status
